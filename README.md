@@ -4,7 +4,7 @@
 ### Full-Stack Developer — React · TypeScript · Node.js · PostgreSQL
 
 [![Website](https://img.shields.io/badge/Portfolio-raveenwebdeveloper.com-0f766e?style=for-the-badge&logo=google-chrome&logoColor=white)](https://raveenwebdeveloper.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ravin-poonia-a5892332a)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raveen-poonia-2b81b8458)
 [![Email](https://img.shields.io/badge/Email-raveenwebdeveloper%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raveenwebdeveloper@gmail.com)
 
 <p>
