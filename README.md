@@ -3,7 +3,7 @@
 # Hi, I'm Raveen Poonia 👋
 ### Full-Stack Developer — React · TypeScript · Node.js · PostgreSQL
 
-[![Website](https://img.shields.io/badge/Portfolio-raveenwebdeveloper.com-0f766e?style=for-the-badge&logo=google-chrome&logoColor=white)](https://raveenwebdeveloper.com)
+[![Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Site-0f766e?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-umber-phi-x5nk1402nb.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raveen-poonia-2b81b8458)
 [![Email](https://img.shields.io/badge/Email-raveenwebdeveloper%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raveenwebdeveloper@gmail.com)
 
@@ -33,10 +33,10 @@ I'm a **Full-Stack Developer** from Rajasthan, India (pursuing **BCA 3rd Year**)
 
 | Project | Highlights | Stack | Metrics |
 | :--- | :--- | :--- | :--- |
-| **[My Business](https://github.com/raveenwebdeveloper/My-Business)** | Unified Hotel, Dharmkanta & Shop (Kiraya) accounting, payroll, ₹20–₹300 vehicle rate counts, Razorpay QR webhooks & PhonePe manual proof review | `React` `TS` `Node.js` `PostgreSQL` `Razorpay` | **42 APIs · 23 Tables · 4 Roles** |
-| **[Bulk Sender Software](https://github.com/raveenwebdeveloper/Bulk-Sender-Software)** | Real-time WhatsApp automation with Baileys QR pairing, crash-safe `SKIP LOCKED` worker, Video (≤20 MB)/PDF media, PDF/Excel/CSV imports & EN/HI i18n | `React` `TS` `Socket.IO` `Baileys` `PostgreSQL` | **37 APIs · 10 Tables · Live QR** |
-| **[Library Management System](https://github.com/raveenwebdeveloper/Library)** | Strict 3-role RBAC (Owner/Librarian/Student), book pricing & damage deductions, ₹10/day auto fines, fees (Cash/Online + Left/Rejoin), stock orders & expenses | `React` `TS` `Node.js` `PostgreSQL` `Argon2id` | **48 APIs · 14 Tables · 3 Roles** |
-| **[Food Card Platform](https://github.com/raveenwebdeveloper/Food-Card)** | Digital menu, server-computed integer-paise cart, ACID checkout with receipts, magic-byte image validation (2 MB), order queue & owner sales reports | `React` `TS` `Node.js` `PostgreSQL` `PWA` | **21 APIs · 9 Tables · ACID** |
+| **[My Business](https://github.com/raveenwebdeveloper/My-Business)** · [Live ↗](https://my-business-app-thsj.onrender.com) | Unified Hotel, Dharmkanta & Shop (Kiraya) accounting, payroll, ₹20–₹300 vehicle rate counts, Razorpay QR webhooks & PhonePe manual proof review | `React` `TS` `Node.js` `PostgreSQL` `Razorpay` | **42 APIs · 23 Tables · 4 Roles** |
+| **[Bulk Sender Software](https://github.com/raveenwebdeveloper/Bulk-Sender-Software)** · [Live ↗](https://bulk-sender-app.onrender.com) | Real-time WhatsApp automation with Baileys QR pairing, crash-safe `SKIP LOCKED` worker, Video (≤20 MB)/PDF media, PDF/Excel/CSV imports & EN/HI i18n | `React` `TS` `Socket.IO` `Baileys` `PostgreSQL` | **37 APIs · 10 Tables · Live QR** |
+| **[Library Management System](https://github.com/raveenwebdeveloper/Library)** · [Live ↗](https://library-app-thwu.onrender.com) | Strict 3-role RBAC (Owner/Librarian/Student), book pricing & damage deductions, ₹10/day auto fines, fees (Cash/Online + Left/Rejoin), stock orders & expenses | `React` `TS` `Node.js` `PostgreSQL` `Argon2id` | **48 APIs · 14 Tables · 3 Roles** |
+| **[Food Card Platform](https://github.com/raveenwebdeveloper/Food-Card)** · [Live ↗](https://food-card-app.onrender.com) | Digital menu, server-computed integer-paise cart, ACID checkout with receipts, magic-byte image validation (2 MB), order queue & owner sales reports | `React` `TS` `Node.js` `PostgreSQL` `PWA` | **21 APIs · 9 Tables · ACID** |
 
 ---
 
