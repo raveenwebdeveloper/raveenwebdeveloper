@@ -8,7 +8,7 @@
 [![Email](https://img.shields.io/badge/Email-raveenwebdeveloper%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raveenwebdeveloper@gmail.com)
 
 <p>
-  <b>13 Full-Stack Projects</b> &nbsp;•&nbsp;
+  <b>12 Live Cloud Apps + Offline APK</b> &nbsp;•&nbsp;
   <b>280+ APIs / SSE / RESP2 Endpoints</b> &nbsp;•&nbsp;
   <b>130+ PostgreSQL Tables & RLS</b> &nbsp;•&nbsp;
   <b>Web PWA · Android APK · Windows EXE</b>
@@ -47,15 +47,15 @@ Every project below is built in **pure JavaScript (ES Modules)** with **React 19
 
 | Project | What It Does | Stack & Key Highlights | Status |
 | :--- | :--- | :--- | :--- |
-| **[ABC Shopping](https://github.com/raveenwebdeveloper/E-commerce-Marketplace)** | Multi-vendor e-commerce marketplace (BRD v1.4 & DFD v2.0) | `React 19` `PostgreSQL` `Live GPS` · PhonePe/COD, atomic stock lock, GST invoicing, POD OTP, 6 roles | **66 APIs · 21 Tables** |
-| **[ChatPulse (WhatsApp Clone)](https://github.com/raveenwebdeveloper/WhatsApp-Clone)** | Real-time WhatsApp Web clone with zero Pusher/Redis | `Native SSE (<50ms)` `PostgreSQL` · Blue ticks, typing, groups, 24h Status, magic-byte media, Admin kill-switch | **20/20 Tests PASS** |
-| **[InstaPulse (Instagram Clone)](https://github.com/raveenwebdeveloper/Instagram-Clone)** | Full-stack creator social network (Feed, Reels, Stories) | `React 19` `PostgreSQL` · Nested replies, DMs, private accounts, storage quotas, D10 audit trail | **20/20 Tests PASS** |
-| **[SeekSphere](https://github.com/raveenwebdeveloper/SeekSphere)** | Self-hosted BM25 search engine & web crawler | `BM25` `DNS-Pinned Crawler` `RLS` · Zero-TOCTOU SSRF guard, facets, zero-log privacy mode | **24/24 Tests PASS** |
-| **[MindPilot AI](https://github.com/raveenwebdeveloper/MindPilot-AI)** | Multi-tenant AI agents & RAG studio | `TF-IDF RAG` `Local Engine` `PG` · Prompt-injection guard, approval-gated tools, trace viewer | **Zero-Key Ready** |
-| **[FlashKV](https://github.com/raveenwebdeveloper/FlashKV)** | Redis-compatible in-memory KV store + web console | `RESP2 TCP :6380` `Node.js` `PG` · `redis-cli` ready, slowlog, IP allowlist, snapshot export & metering | **RESP2 TCP Ready** |
-| **[DataCore DB](https://github.com/raveenwebdeveloper/DataCore-DB)** | Relational SQL database-as-a-service & query console | `SQL Engine` `PostgreSQL` `RLS` · LIMIT/OFFSET, `/explain`, atomic staging restore, 10k-row benchmark | **Benchmarked** |
-| **[CodeForge](https://github.com/raveenwebdeveloper/CodeForge)** | Browser-based C compiler IDE & sandbox VM | `Pure-JS C VM` `Web IDE` `PWA` · Multi-file `#include`, syntax overlay, autosave, credit refunds | **Zero Host Risk** |
-| **[Ludo Boss](https://github.com/raveenwebdeveloper/Ludo-Boss)** | 2–6 player board game (Square, Pentagon & Hexagon) | `Game Engine` `AI Bot` `SVG` · Offline Pass & Play, 3D dice, Spin Wheel, 3 themes, online rooms | **Offline APK Ready** |
+| **[ABC Shopping](https://github.com/raveenwebdeveloper/E-commerce-Marketplace)** · [Live ↗](https://abc-shopping-marketplace.onrender.com) | Multi-vendor e-commerce marketplace (BRD v1.4 & DFD v2.0) | `React 19` `PostgreSQL` `Live GPS` · PhonePe/COD, atomic stock lock, GST invoicing, POD OTP, 6 roles | **Live · 66 APIs** |
+| **[ChatPulse (WhatsApp Clone)](https://github.com/raveenwebdeveloper/WhatsApp-Clone)** · [Live ↗](https://chatpulse-whatsapp-clone.onrender.com) | Real-time WhatsApp Web clone with zero Pusher/Redis | `Native SSE (<50ms)` `PostgreSQL` · Blue ticks, typing, groups, 24h Status, magic-byte media, Admin kill-switch | **Live · 20/20 Tests** |
+| **[InstaPulse (Instagram Clone)](https://github.com/raveenwebdeveloper/Instagram-Clone)** · [Live ↗](https://instapulse-instagram-clone.onrender.com) | Full-stack creator social network (Feed, Reels, Stories) | `React 19` `PostgreSQL` · Nested replies, DMs, private accounts, storage quotas, D10 audit trail | **Live · 20/20 Tests** |
+| **[SeekSphere](https://github.com/raveenwebdeveloper/SeekSphere)** · [Live ↗](https://seeksphere-saas.onrender.com) | Self-hosted BM25 search engine & web crawler | `BM25` `DNS-Pinned Crawler` `RLS` · Zero-TOCTOU SSRF guard, facets, zero-log privacy mode | **Live · 24/24 Tests** |
+| **[MindPilot AI](https://github.com/raveenwebdeveloper/MindPilot-AI)** · [Live ↗](https://mindpilot-ai-saas.onrender.com) | Multi-tenant AI agents & RAG studio | `TF-IDF RAG` `Local Engine` `PG` · Prompt-injection guard, approval-gated tools, trace viewer | **Live · Zero-Key** |
+| **[FlashKV](https://github.com/raveenwebdeveloper/FlashKV)** · [Live ↗](https://flashkv-saas.onrender.com) | Redis-compatible in-memory KV store + web console | `RESP2 TCP :6380` `Node.js` `PG` · `redis-cli` ready, slowlog, IP allowlist, snapshot export & metering | **Live · Web Console** |
+| **[DataCore DB](https://github.com/raveenwebdeveloper/DataCore-DB)** · [Live ↗](https://datacore-db-saas.onrender.com) | Relational SQL database-as-a-service & query console | `SQL Engine` `PostgreSQL` `RLS` · LIMIT/OFFSET, `/explain`, atomic staging restore, 10k-row benchmark | **Live · Benchmarked** |
+| **[CodeForge](https://github.com/raveenwebdeveloper/CodeForge)** · [Live ↗](https://codeforge-saas.onrender.com) | Browser-based C compiler IDE & sandbox VM | `Pure-JS C VM` `Web IDE` `PWA` · Multi-file `#include`, syntax overlay, autosave, credit refunds | **Live · Zero Risk** |
+| **[Ludo Boss](https://github.com/raveenwebdeveloper/Ludo-Boss)** · [APK ↗](https://github.com/raveenwebdeveloper/Ludo-Boss/actions) | 2–6 player board game (Square, Pentagon & Hexagon) | `Capacitor` `AI Bot` `SVG` · Offline Pass & Play, 3D dice, Spin Wheel, 3 themes, online rooms | **Offline Android APK** |
 
 ---
 
