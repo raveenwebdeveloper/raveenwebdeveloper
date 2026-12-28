@@ -1,16 +1,16 @@
 <div align="center">
 
 # Hi, I'm Raveen Poonia 👋
-### Full-Stack Developer — React · TypeScript · Node.js · PostgreSQL
+### Full-Stack Developer — React · TypeScript · JavaScript · Node.js · PostgreSQL
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Site-0f766e?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-umber-phi-x5nk1402nb.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raveen-poonia-2b81b8458)
 [![Email](https://img.shields.io/badge/Email-raveenwebdeveloper%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raveenwebdeveloper@gmail.com)
 
 <p>
-  <b>4 Full-Stack Live Apps</b> &nbsp;•&nbsp;
-  <b>148+ Secured REST APIs</b> &nbsp;•&nbsp;
-  <b>56+ PostgreSQL Tables</b> &nbsp;•&nbsp;
+  <b>13 Full-Stack Projects</b> &nbsp;•&nbsp;
+  <b>280+ APIs / SSE / RESP2 Endpoints</b> &nbsp;•&nbsp;
+  <b>130+ PostgreSQL Tables & RLS</b> &nbsp;•&nbsp;
   <b>Web PWA · Android APK · Windows EXE</b>
 </p>
 
@@ -19,18 +19,18 @@
 ---
 
 ### 🚀 About Me
-I'm a **Full-Stack Developer** from Rajasthan, India (pursuing **BCA 3rd Year**), focused on building **security-first, database-backed Progressive Web Apps (PWAs)** with clean architecture and real-world business workflows.
+I'm a **Full-Stack Developer** from Rajasthan, India (pursuing **BCA 3rd Year**), focused on building **security-first, Zero-SaaS, database-backed platforms** with clean architecture, complete **BRD & DFD (v2.0)** specifications, and real-world business & systems engineering workflows.
 
-- 🛠️ Migrated legacy PHP, Electron & multi-DB prototypes into unified **React + TypeScript + Node.js/Express + PostgreSQL** platforms
-- 🔐 Experienced with **Argon2id auth, HTTP-only cookie sessions, strict multi-role RBAC, Zod validation, ACID SQL transactions & immutable audit logs**
-- ⚡ Built real-time systems using **Socket.IO, Baileys WhatsApp QR pairing, crash-safe `FOR UPDATE SKIP LOCKED` workers & Razorpay/UPI payment verification**
-- 📱💻 Shipped **3 flagship apps** across **Web PWA (Render + Neon)**, fullscreen **Android APKs (PWABuilder TWA + `assetlinks.json`)**, and **Windows PC installers (`.exe` via Electron 35 + electron-builder NSIS)** — including a bundled local **Baileys** real WhatsApp engine in `Bulk Sender`
-- 📐 Document every project with As-Built **BRD & DFD (v2.1)** specifications
+- 🛠️ Built **13 end-to-end projects** across **React 19 + TypeScript/JavaScript + Node.js/Express + PostgreSQL** — including **4 live deployed flagship apps** and **9 Zero-SaaS clones & infrastructure engines**
+- 🔐 Experienced with **Argon2id/scrypt auth, HTTP-only sessions, strict multi-role RBAC, PostgreSQL RLS, ACID SQL transactions, HMAC webhooks, magic-byte media guards & immutable D10 audit logs**
+- ⚡ Built real-time systems using **native Server-Sent Events (SSE), Socket.IO, Baileys WhatsApp QR pairing, RESP2 TCP wire protocol (`:6380`) & crash-safe `FOR UPDATE SKIP LOCKED` workers**
+- 🧠 Engineered custom zero-key engines: **pure-JS C compiler VM, SQL engine with atomic restore, BM25 search + DNS-pinned crawler, TF-IDF RAG AI agents & multi-board Ludo AI engine**
+- 📱💻 Shipped **3 flagship platforms** across **Web PWA (Render + Neon)**, fullscreen **Android APKs (PWABuilder TWA + `assetlinks.json`)**, and **Windows PC installers (`.exe` via Electron 35)**
 - 🎯 Open to **Full-Stack / Frontend / Backend Developer roles, internships & freelance projects**
 
 ---
 
-### 🏆 Featured Projects
+### 🏆 Live Deployed Flagship Apps (4)
 
 | Project | Highlights | Platforms & Stack | Metrics |
 | :--- | :--- | :--- | :--- |
@@ -38,6 +38,24 @@ I'm a **Full-Stack Developer** from Rajasthan, India (pursuing **BCA 3rd Year**)
 | **[Bulk Sender Software](https://github.com/raveenwebdeveloper/Bulk-Sender-Software)** · [Live ↗](https://bulk-sender-app.onrender.com) | Real-time WhatsApp automation with Baileys QR pairing, crash-safe `SKIP LOCKED` worker, Video (≤20 MB)/PDF, CSV/Excel/PDF import & EN/HI i18n | **Web · APK · EXE (Real WA)** · `Socket.IO` `Baileys` `Electron` | **37 APIs · 10 Tables · Live QR** |
 | **[Library Management System](https://github.com/raveenwebdeveloper/Library)** · [Live ↗](https://library-app-thwu.onrender.com) | Strict 3-role RBAC (Owner/Librarian/Student), book pricing & damage deductions, ₹10/day auto fines, fees, stock orders & expenses | **Web · APK · EXE** · `React` `TS` `PostgreSQL` `Electron` | **48 APIs · 14 Tables · 3 Roles** |
 | **[Food Card Platform](https://github.com/raveenwebdeveloper/Food-Card)** · [Live ↗](https://food-card-app.onrender.com/#login) | Digital menu, server-computed integer-paise cart, ACID checkout with receipts, magic-byte image validation (2 MB), order queue & sales reports | **Web PWA** · `React` `TS` `Node.js` `PostgreSQL` | **21 APIs · 9 Tables · ACID** |
+
+---
+
+### ⚡ Zero-SaaS Systems & Clone Suite (9 — New!)
+
+Every project below is built in **pure JavaScript (ES Modules)** with **React 19 + Node.js/Express + PostgreSQL**, includes complete **BRD/DFD documentation**, automated smoke tests, and **₹0 local/cloud readiness** (`render.yaml` + Neon-safe migrations):
+
+| Project | What It Does | Stack & Key Highlights | Status |
+| :--- | :--- | :--- | :--- |
+| **[ABC Shopping](https://github.com/raveenwebdeveloper/E-commerce-Marketplace)** | Multi-vendor e-commerce marketplace (BRD v1.4 & DFD v2.0) | `React 19` `PostgreSQL` `Live GPS` · PhonePe/COD, atomic stock lock, GST invoicing, POD OTP, 6 roles | **66 APIs · 21 Tables** |
+| **[ChatPulse (WhatsApp Clone)](https://github.com/raveenwebdeveloper/WhatsApp-Clone)** | Real-time WhatsApp Web clone with zero Pusher/Redis | `Native SSE (<50ms)` `PostgreSQL` · Blue ticks, typing, groups, 24h Status, magic-byte media, Admin kill-switch | **20/20 Tests PASS** |
+| **[InstaPulse (Instagram Clone)](https://github.com/raveenwebdeveloper/Instagram-Clone)** | Full-stack creator social network (Feed, Reels, Stories) | `React 19` `PostgreSQL` · Nested replies, DMs, private accounts, storage quotas, D10 audit trail | **20/20 Tests PASS** |
+| **[SeekSphere](https://github.com/raveenwebdeveloper/SeekSphere)** | Self-hosted BM25 search engine & web crawler | `BM25` `DNS-Pinned Crawler` `RLS` · Zero-TOCTOU SSRF guard, facets, zero-log privacy mode | **24/24 Tests PASS** |
+| **[MindPilot AI](https://github.com/raveenwebdeveloper/MindPilot-AI)** | Multi-tenant AI agents & RAG studio | `TF-IDF RAG` `Local Engine` `PG` · Prompt-injection guard, approval-gated tools, trace viewer | **Zero-Key Ready** |
+| **[FlashKV](https://github.com/raveenwebdeveloper/FlashKV)** | Redis-compatible in-memory KV store + web console | `RESP2 TCP :6380` `Node.js` `PG` · `redis-cli` ready, slowlog, IP allowlist, snapshot export & metering | **RESP2 TCP Ready** |
+| **[DataCore DB](https://github.com/raveenwebdeveloper/DataCore-DB)** | Relational SQL database-as-a-service & query console | `SQL Engine` `PostgreSQL` `RLS` · LIMIT/OFFSET, `/explain`, atomic staging restore, 10k-row benchmark | **Benchmarked** |
+| **[CodeForge](https://github.com/raveenwebdeveloper/CodeForge)** | Browser-based C compiler IDE & sandbox VM | `Pure-JS C VM` `Web IDE` `PWA` · Multi-file `#include`, syntax overlay, autosave, credit refunds | **Zero Host Risk** |
+| **[Ludo Boss](https://github.com/raveenwebdeveloper/Ludo-Boss)** | 2–6 player board game (Square, Pentagon & Hexagon) | `Game Engine` `AI Bot` `SVG` · Offline Pass & Play, 3D dice, Spin Wheel, 3 themes, online rooms | **Offline APK Ready** |
 
 ---
 
