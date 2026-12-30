@@ -4,14 +4,15 @@
 ### Full-Stack Developer — React · TypeScript · JavaScript · Node.js · PostgreSQL
 
 [![Portfolio](https://img.shields.io/badge/Live_Portfolio-Visit_Site-0f766e?style=for-the-badge&logo=vercel&logoColor=white)](https://portfolio-umber-phi-x5nk1402nb.vercel.app)
+[![Resume](https://img.shields.io/badge/Resume-Download_PDF-1e293b?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](https://portfolio-umber-phi-x5nk1402nb.vercel.app/resume/Raveen_Poonia_Resume.pdf)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/raveen-poonia-2b81b8458)
 [![Email](https://img.shields.io/badge/Email-raveenwebdeveloper%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:raveenwebdeveloper@gmail.com)
 
 <p>
-  <b>12 Live Cloud Apps + Offline APK</b> &nbsp;•&nbsp;
+  <b>12 Live Cloud Apps</b> &nbsp;•&nbsp;
+  <b>4 Android APKs &amp; 3 Windows EXEs</b> &nbsp;•&nbsp;
   <b>280+ APIs / SSE / RESP2 Endpoints</b> &nbsp;•&nbsp;
-  <b>130+ PostgreSQL Tables & RLS</b> &nbsp;•&nbsp;
-  <b>Web PWA · Android APK · Windows EXE</b>
+  <b>130+ PostgreSQL Tables &amp; RLS</b>
 </p>
 
 </div>
@@ -34,9 +35,9 @@ I'm a **Full-Stack Developer** from Rajasthan, India (pursuing **BCA 3rd Year**)
 
 | Project | Highlights | Platforms & Stack | Metrics |
 | :--- | :--- | :--- | :--- |
-| **[My Business](https://github.com/raveenwebdeveloper/My-Business)** · [Live ↗](https://my-business-app-thsj.onrender.com) | Unified Hotel, Dharmkanta & Shop (Kiraya) accounting, payroll, ₹20–₹300 vehicle rates, Razorpay webhooks & PhonePe proof review | **Web · APK · EXE** · `React` `TS` `PostgreSQL` `Electron` | **42 APIs · 23 Tables · 4 Roles** |
-| **[Bulk Sender Software](https://github.com/raveenwebdeveloper/Bulk-Sender-Software)** · [Live ↗](https://bulk-sender-app.onrender.com) | Real-time WhatsApp automation with Baileys QR pairing, crash-safe `SKIP LOCKED` worker, Video (≤20 MB)/PDF, CSV/Excel/PDF import & EN/HI i18n | **Web · APK · EXE (Real WA)** · `Socket.IO` `Baileys` `Electron` | **37 APIs · 10 Tables · Live QR** |
-| **[Library Management System](https://github.com/raveenwebdeveloper/Library)** · [Live ↗](https://library-app-thwu.onrender.com) | Strict 3-role RBAC (Owner/Librarian/Student), book pricing & damage deductions, ₹10/day auto fines, fees, stock orders & expenses | **Web · APK · EXE** · `React` `TS` `PostgreSQL` `Electron` | **48 APIs · 14 Tables · 3 Roles** |
+| **[My Business](https://github.com/raveenwebdeveloper/My-Business)** · [Live ↗](https://my-business-app-thsj.onrender.com) · [APK ⬇](https://github.com/raveenwebdeveloper/Portfolio/releases/download/downloads/My-Business-Android-1.0.0.apk) · [EXE ⬇](https://github.com/raveenwebdeveloper/Portfolio/releases/download/downloads/My-Business-Setup-1.0.0.exe) | Unified Hotel, Dharmkanta & Shop (Kiraya) accounting, payroll, ₹20–₹300 vehicle rates, Razorpay webhooks & PhonePe proof review | **Web · APK · EXE** · `React` `TS` `PostgreSQL` `Electron` | **42 APIs · 23 Tables · 4 Roles** |
+| **[Bulk Sender Software](https://github.com/raveenwebdeveloper/Bulk-Sender-Software)** · [Live ↗](https://bulk-sender-app.onrender.com) · [APK ⬇](https://github.com/raveenwebdeveloper/Bulk-Sender-Software/releases/download/v1.0.0/Bulk-Sender-Android-1.0.0.apk) · [EXE ⬇](https://github.com/raveenwebdeveloper/Bulk-Sender-Software/releases/download/v1.0.0/Bulk-Sender-Setup-1.0.0.exe) | Real-time WhatsApp automation with Baileys QR pairing, crash-safe `SKIP LOCKED` worker, Video (≤20 MB)/PDF, CSV/Excel/PDF import & EN/HI i18n | **Web · APK · EXE (Real WA)** · `Socket.IO` `Baileys` `Electron` | **37 APIs · 10 Tables · Live QR** |
+| **[Library Management System](https://github.com/raveenwebdeveloper/Library)** · [Live ↗](https://library-app-thwu.onrender.com) · [APK ⬇](https://github.com/raveenwebdeveloper/Library/releases/download/v1.0.0/Library-Android-1.0.0.apk) · [EXE ⬇](https://github.com/raveenwebdeveloper/Library/releases/download/v1.0.0/Library-Setup-1.0.0.exe) | Strict 3-role RBAC (Owner/Librarian/Student), book pricing & damage deductions, ₹10/day auto fines, fees, stock orders & expenses | **Web · APK · EXE** · `React` `TS` `PostgreSQL` `Electron` | **48 APIs · 14 Tables · 3 Roles** |
 | **[Food Card Platform](https://github.com/raveenwebdeveloper/Food-Card)** · [Live ↗](https://food-card-app.onrender.com/#login) | Digital menu, server-computed integer-paise cart, ACID checkout with receipts, magic-byte image validation (2 MB), order queue & sales reports | **Web PWA** · `React` `TS` `Node.js` `PostgreSQL` | **21 APIs · 9 Tables · ACID** |
 
 ---
@@ -55,7 +56,7 @@ Every project below is built in **pure JavaScript (ES Modules)** with **React 19
 | **[FlashKV](https://github.com/raveenwebdeveloper/FlashKV)** · [Live ↗](https://flashkv-saas.onrender.com) | Redis-compatible in-memory KV store + web console | `RESP2 TCP :6380` `Node.js` `PG` · `redis-cli` ready, slowlog, IP allowlist, snapshot export & metering | **Live · Web Console** |
 | **[DataCore DB](https://github.com/raveenwebdeveloper/DataCore-DB)** · [Live ↗](https://datacore-db-saas.onrender.com) | Relational SQL database-as-a-service & query console | `SQL Engine` `PostgreSQL` `RLS` · LIMIT/OFFSET, `/explain`, atomic staging restore, 10k-row benchmark | **Live · Benchmarked** |
 | **[CodeForge](https://github.com/raveenwebdeveloper/CodeForge)** · [Live ↗](https://codeforge-saas.onrender.com) | Browser-based C compiler IDE & sandbox VM | `Pure-JS C VM` `Web IDE` `PWA` · Multi-file `#include`, syntax overlay, autosave, credit refunds | **Live · Zero Risk** |
-| **[Ludo Boss](https://github.com/raveenwebdeveloper/Ludo-Boss)** · [APK ↗](https://github.com/raveenwebdeveloper/Ludo-Boss/actions) | 2–6 player board game (Square, Pentagon & Hexagon) | `Capacitor` `AI Bot` `SVG` · Offline Pass & Play, 3D dice, Spin Wheel, 3 themes, online rooms | **Offline Android APK** |
+| **[Ludo Boss](https://github.com/raveenwebdeveloper/Ludo-Boss)** · [APK ⬇](https://github.com/raveenwebdeveloper/Ludo-Boss/releases/download/v1.0.0/Ludo-Boss-Offline.apk) | 2–6 player board game (Square, Pentagon & Hexagon) | `Capacitor` `AI Bot` `SVG` · Offline Pass & Play, 3D dice, Spin Wheel, 3 themes, online rooms | **Offline Android APK (4 MB)** |
 
 ---
 
